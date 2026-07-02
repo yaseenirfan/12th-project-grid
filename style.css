@@ -1,0 +1,145 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     background-image: url("images/images.png");
+     color: white;
+     font-family: Arial, Helvetica, sans-serif;
+ }
+
+ header {
+     text-align: center;
+     padding: 30px;
+ }
+
+ header h1 {
+     margin-bottom: 10px;
+ }
+
+ .container {
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr;
+     grid-template-rows: 290px 290px;
+     gap: 20px;
+     width: 90%;
+     margin: auto;
+ }
+
+ .card {
+     background: #101a33;
+     border-radius: 15px;
+     padding: 20px;
+ }
+ 
+ 
+ .card img {
+     width: 100%;
+     height: 190px;
+
+ }
+
+ #a {
+     border: 1px rgba(226, 156, 5, 0.912) solid;
+     color: rgba(226, 156, 5, 0.912);
+ }
+ #a:hover{
+    box-shadow: 25px 10px 10px rgba(226, 156, 5, 0.912);
+} 
+
+ #b {
+     border: 1px rgba(26, 6, 250, 0.979) solid;
+     color: rgba(26, 6, 250, 0.979);
+ }
+ #b:hover{
+    box-shadow: 25px 10px 10px rgba(26, 6, 250, 0.979);
+} 
+ #c {
+     border: 1px rgba(157, 0, 255, 0.979) solid;
+     color: rgba(157, 0, 255, 0.979);
+ }
+#c:hover{
+    box-shadow: 25px 10px 10px  rgba(157, 0, 255, 0.979);
+} 
+ #d {
+     border: 1px rgba(65, 183, 226, 0.979) solid;
+     color: rgba(65, 183, 226, 0.979);
+ }
+#d:hover{
+    box-shadow: 25px 10px 10px rgba(65, 183, 226, 0.979);
+ }
+ #e {
+     border: 1px rgba(255, 225, 0, 0.979) solid;
+     color: rgba(255, 225, 0, 0.979);
+ }
+#e:hover{
+    box-shadow: 25px 10px 10px rgba(255, 225, 0, 0.979);
+ }
+
+ #f {
+     border: 1px rgba(13, 113, 13, 0.979) solid;
+     color: rgba(13, 113, 13, 0.979);
+ }
+#f:hover{
+    box-shadow: 25px 10px 10px rgba(13, 113, 13, 0.979);
+ }
+
+ .card h2 {
+     text-align: center;
+     padding-bottom: 10px;
+ }
+
+
+ footer {
+     text-align: center;
+     margin: 40px;
+ }
+
+ /* for tablets */
+ @media (max-width: 768px) {
+     body {
+         background-image: url("images/images.png");
+         color: white;
+         font-family: Arial, Helvetica, sans-serif;
+         width: 648px;
+         ;
+     }
+
+     .container {
+         display: grid;
+         grid-template-columns: 1fr;
+         grid-template-rows: 290px 290px;
+         gap: 20px;
+         width: 90%;
+         margin: auto;
+     }
+
+ }
+
+ /* for mobiles screen */
+ @media (max-width: 350px) {
+     body {
+         background-image: url("images/images.png") ;
+         color: white;
+         font-family: Arial, Helvetica, sans-serif;
+         width: 348px;
+         
+     }
+
+     .card img {
+         width: 100%;
+         height: 120px;
+
+     }
+
+     .container {
+         display: grid;
+         grid-template-columns: 1fr;
+         grid-template-rows: 220px 220px;
+         gap: 20px;
+         width: 90%;
+         margin: auto;
+     }
+ }
